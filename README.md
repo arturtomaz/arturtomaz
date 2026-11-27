@@ -3,7 +3,7 @@
 
 💻 Minha trajetória na tecnologia combina base teórica acadêmica com atuação prática em desenvolvimento de sistemas, UX/UI e liderança de equipes.
 
-🚀 Atualmente, atuo como Estagiário de Desenvolvimento Front-end na Blueticket, focando na modernização de sistemas legados (Vue.js, TypeScript, React Native), otimização de rotas e rotinas de deploy (AWS). Anteriormente, integrei a Diretoria Executiva da Autojun, onde liderei uma equipe multifuncional de 30 pessoas (incluindo gerentes e desenvolvedores) e coordenei a gestão de 13 projetos web.
+🚀 Atualmente, atuo com desenvolvimento front-end na Blueticket, focando na modernização de sistemas legados (Vue.js, TypeScript, React Native), otimização de rotas e rotinas de deploy (AWS). Anteriormente, integrei a Diretoria Executiva da Autojun, onde liderei uma equipe multifuncional de 30 pessoas (incluindo gerentes e desenvolvedores) e coordenei a gestão de 13 projetos web.
 
 🎯 Tenho me aprofundado em Engenharia de Software e Sistemas Distribuídos, explorando padrões de arquitetura, mensageria, concorrência e processamento em lote. Busco conectar design intuitivo no front-end a arquiteturas backend eficientes e escaláveis.
 
